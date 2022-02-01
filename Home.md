@@ -3,4 +3,4 @@
 Hola Bienvenidos esto es solo una practica 
 
 ### Para mayor información 
-Escribame aqui
+[Escribame aqui](Contact)
